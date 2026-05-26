@@ -1,0 +1,5 @@
+mailbox.db
+mailbox.db-*
+__pycache__/
+*.py[cod]
+.venv/
